@@ -1,0 +1,18 @@
+{
+  "name": "Zender FX — Deal Calculator",
+  "short_name": "Zender FX",
+  "description": "Zender Finance Limited FX Deal Calculator",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1a2a4a",
+  "icons": [
+    {
+      "src": "logo-icon.jpeg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
